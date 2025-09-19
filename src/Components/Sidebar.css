@@ -1,0 +1,140 @@
+/* Sidebar container */
+.sidebar {
+  position: fixed;
+  left: 0;
+  top: 0;
+  height: 100vh;
+  background: #1e1e2f;
+  color: #fff;
+  width: 240px;
+  transition: width 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 2px 0 6px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+  z-index: 1000;
+}
+
+.sidebar.collapsed {
+  width: 70px;
+}
+
+/* Sidebar header */
+.sidebar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px;
+  background: #27293d;
+  border-bottom: 1px solid #333;
+}
+
+.brand {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #f1f1f1;
+}
+
+.toggle-btn {
+  background: none;
+  border: none;
+  font-size: 1.4rem;
+  color: #fff;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.toggle-btn:hover {
+  transform: rotate(90deg);
+  color: #ff9800;
+}
+
+/* Menu items */
+.menu {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+  flex-grow: 1;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  padding: 12px 18px;
+  font-size: 1rem;
+  cursor: pointer;
+  color: #dcdcdc;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.menu-item svg {
+  margin-right: 12px;
+  font-size: 1.2rem;
+}
+
+.sidebar.collapsed .menu-item svg {
+  margin-right: 0;
+  justify-content: center;
+}
+
+.menu-item:hover {
+  background: #32344d;
+  color: #ff9800;
+}
+
+/* Profile section */
+.profile-section {
+  background: #27293d;
+  padding: 15px;
+  text-align: center;
+  border-top: 1px solid #333;
+}
+
+.profile-picture {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #ff9800;
+  margin-bottom: 10px;
+}
+
+.profile-fallback {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background: #444;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ff9800;
+  font-weight: bold;
+  margin: 0 auto 10px;
+}
+
+.profile-details {
+  color: #dcdcdc;
+}
+
+.profile-name {
+  font-size: 1rem;
+  font-weight: bold;
+  margin: 0;
+}
+
+.profile-role {
+  font-size: 0.85rem;
+  color: #aaa;
+  margin: 0;
+}
+
+/* Tooltip when collapsed */
+.profile-tooltip {
+  font-size: 0.9rem;
+  background: #444;
+  padding: 5px 10px;
+  border-radius: 6px;
+  color: #fff;
+  display: inline-block;
+}

@@ -1,0 +1,21 @@
+.App {
+  font-family: Arial, sans-serif;
+  display: flex;
+}
+
+.content {
+  flex: 1;
+  margin-left: 220px; /* default sidebar open */
+  padding: 20px;
+  transition: margin-left 0.3s;
+}
+
+.sidebar.collapsed ~ .content {
+  margin-left: 60px;
+}
+
+@media screen and (max-width: 768px) {
+  .content {
+    margin-left: 60px;
+  }
+}
